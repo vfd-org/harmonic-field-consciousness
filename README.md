@@ -27,11 +27,11 @@ Optional extensions for real-data examples (EEG/MEG using MNE)
 
 All figures in the paper can be reproduced by running:
 
-python code/generate_fig1_modes.py
-python code/generate_fig2_states.py
-python code/generate_fig3_functional.py
-python code/generate_fig4_delta_paradox.py
-python code/generate_fig5_gating.py
+python figures/generate_figures.py
+
+This single script regenerates all five figures
+(`fig1_harmonic_modes.png` ... `fig5_oscillatory_gating.png`)
+deterministically in the `figures/` directory.
 
 
 The scripts require only standard Python scientific libraries:
